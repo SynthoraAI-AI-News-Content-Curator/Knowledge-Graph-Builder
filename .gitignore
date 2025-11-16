@@ -1,0 +1,99 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Testing
+coverage/
+.nyc_output
+test-results/
+playwright-report/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# ML Models
+ml-models/**/*.pkl
+ml-models/**/*.h5
+ml-models/**/*.pt
+ml-models/**/*.pth
+ml-models/**/*.onnx
+ml-models/**/checkpoint/
+ml-models/**/runs/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Data
+data/
+*.csv
+*.json.gz
+*.parquet
+
+# Cache
+.cache/
+.npm/
+.eslintcache
+.node_repl_history
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# Secrets
+*.pem
+*.key
+*.crt
+secrets/
+.secrets/
+
+# Neo4j
+neo4j-data/
+neo4j-logs/
+
+# MongoDB
+mongo-data/
+
+# Redis
+redis-data/
